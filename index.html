@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Фитнес-клуб «Грация» — групповые и индивидуальные занятия: йога, стретчинг, джампинг, пилатес. Запишитесь на пробное занятие.">
+  <title>Фитнес-клуб «Грация» — движение, которое вдохновляет</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header header--light">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Грация — на главную">
+        <span class="logo__mark"><span>Г</span></span>
+        <span class="logo__text">
+          <span class="logo__title">Грация</span>
+          <span class="logo__sub">Fitness Club</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="services.html">Услуги</a></li>
+          <li><a class="nav__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary" href="record.html">Записаться</a>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" aria-label="Мобильное меню">
+    <a href="index.html">Главная</a>
+    <a href="services.html">Услуги</a>
+    <a href="index.html#advantages">Преимущества</a>
+    <a href="#contacts">Контакты</a>
+    <a class="btn btn--primary" href="record.html">Записаться на пробное занятие</a>
+  </nav>
+
+  <!-- Главный экран -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="img/hero.jpg" alt="Практика йоги на закате" loading="eager">
+    </div>
+
+    <div class="container hero__inner">
+      <div>
+        <span class="eyebrow" style="color:#ffc46b">Фитнес-клуб «Грация»</span>
+        <h1 class="hero__motto">Движение, <em>которое</em> вдохновляет</h1>
+        <p class="hero__lead">
+          Йога, стретчинг, джампинг и пилатес — групповые и персональные занятия
+          в уютных залах для тех, кто выбирает здоровье, силу и гармонию.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="record.html">Записаться на пробное занятие</a>
+          <a class="btn btn--ghost" href="services.html">Наши услуги</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat"><b data-count="12" data-suffix=" лет">0</b><span>опыта</span></div>
+          <div class="hero__stat"><b data-count="4">0</b><span>направления</span></div>
+          <div class="hero__stat"><b data-count="1500" data-suffix="+">0</b><span>довольных клиентов</span></div>
+        </div>
+      </div>
+
+      <aside class="hero__card">
+        <h3>Свободные места</h3>
+        <p>Ближайшие групповые занятия этой недели</p>
+        <div class="hero__slots">
+          <div class="hero__slot"><b>Йога · утро</b><span>Пн 09:00</span></div>
+          <div class="hero__slot"><b>Стретчинг</b><span>Ср 19:00</span></div>
+          <div class="hero__slot"><b>Джампинг</b><span>Чт 18:30</span></div>
+          <div class="hero__slot"><b>Пилатес</b><span>Сб 11:00</span></div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true"></div>
+  </section>
+
+  <!-- Преимущества -->
+  <section class="section" id="advantages">
+    <div class="container">
+      <span class="eyebrow">Почему мы</span>
+      <h2 class="section-title reveal">Преимущества клуба «Грация»</h2>
+      <p class="section-sub reveal" data-delay="1">Мы создаём пространство, где заниматься с удовольствием хочет каждый — от новичка до опытного практикующего.</p>
+
+      <div class="advantages">
+        <article class="adv reveal">
+          <div class="adv__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/><path d="M12 2l1.8 3.9 4.2.6-3.1 3 .8 4.3L12 11.7 8.3 13.8l.8-4.3-3.1-3 4.2-.6L12 2z"/></svg>
+          </div>
+          <div class="adv__num">01</div>
+          <h3>Профессионалы с опытом</h3>
+          <p>Мы — профессионалы с многолетним опытом работы в сфере фитнеса и оказания услуг.</p>
+        </article>
+
+        <article class="adv reveal" data-delay="1">
+          <div class="adv__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.8 6.6a5 5 0 00-7.1 0L12 8.3l-1.7-1.7a5 5 0 00-7.1 7.1l8.1 8.1a1 1 0 001.4 0l8.1-8.1a5 5 0 000-7.1z"/></svg>
+          </div>
+          <div class="adv__num">02</div>
+          <h3>Забота о ваших целях</h3>
+          <p>Мы знаем потребности в фитнесе и прилагаем максимум усилий, чтобы пребывание в клубе было простым, удобным и приносило результат.</p>
+        </article>
+
+        <article class="adv reveal" data-delay="2">
+          <div class="adv__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M8 5a2 2 0 012-2h4a2 2 0 012 2"/></svg>
+          </div>
+          <div class="adv__num">03</div>
+          <h3>Программа лояльности</h3>
+          <p>Сотрудничество с широким спектром компаний рынка товаров и услуг России позволяет предложить уникальную программу лояльности.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Популярные услуги -->
+  <section class="section section--soft">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+        <div>
+          <span class="eyebrow">Направления</span>
+          <h2 class="section-title reveal">Популярные услуги</h2>
+          <p class="section-sub reveal" data-delay="1" style="margin-bottom:0">Выберите направление и рассчитайте стоимость абонемента на странице «Услуги».</p>
+        </div>
+        <a class="btn btn--violet reveal" data-delay="2" href="services.html">Перейти к услугам</a>
+      </div>
+
+      <div class="preview-grid" style="margin-top:44px">
+        <a class="pcard reveal" href="services.html#yoga">
+          <img src="img/yoga-2.jpg" alt="Занятие йогой" loading="lazy">
+          <div class="pcard__body"><h3>Йога</h3><div class="pcard__price">от 600 ₽ / занятие</div></div>
+        </a>
+        <a class="pcard reveal" data-delay="1" href="services.html#stretching">
+          <img src="img/stretching.jpg" alt="Занятие стретчингом" loading="lazy">
+          <div class="pcard__body"><h3>Стретчинг</h3><div class="pcard__price">от 500 ₽ / занятие</div></div>
+        </a>
+        <a class="pcard reveal" data-delay="2" href="services.html#jumping">
+          <img src="img/jumping.jpg" alt="Занятие джампингом на батутах" loading="lazy">
+          <div class="pcard__body"><h3>Джампинг</h3><div class="pcard__price">от 650 ₽ / занятие</div></div>
+        </a>
+        <a class="pcard reveal" data-delay="3" href="services.html#pilates">
+          <img src="img/pilates.jpg" alt="Занятие пилатесом на реформерах" loading="lazy">
+          <div class="pcard__body"><h3>Пилатес</h3><div class="pcard__price">от 560 ₽ / занятие</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Слайдер отзывов -->
+  <section class="section reviews">
+    <div class="container">
+      <span class="eyebrow">Отзывы</span>
+      <h2 class="section-title reveal">Что говорят наши клиенты</h2>
+      <p class="section-sub reveal" data-delay="1">Реальные истории тех, кто уже занимается в «Грации».</p>
+
+      <div class="reviews__viewport reveal" data-delay="2">
+        <span class="quote-mark" aria-hidden="true">”</span>
+        <div class="reviews__track">
+
+          <article class="review">
+            <div class="review__inner">
+              <div class="review__avatar" aria-hidden="true">АК</div>
+              <div>
+                <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+                <p class="review__text">«Пришла на пробное занятие по йоге и осталась на полгода. Тренеры очень внимательные, атмосфера спокойная и дружелюбная. Уже чувствую, как стала гибче и спокойнее.»</p>
+                <div class="review__author"><b>Анна Кузнецова</b><span>Йога · клиент клуба 6 месяцев</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review">
+            <div class="review__inner">
+              <div class="review__avatar" aria-hidden="true">ДС</div>
+              <div>
+                <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+                <p class="review__text">«Джампинг — это просто праздник! Музыка, энергия, минус лишние килограммы. Занятие проходит незаметно, а после чувствуешь себя на все сто. Спасибо клубу за отличное настроение.»</p>
+                <div class="review__author"><b>Дмитрий Соколов</b><span>Джампинг · клиент клуба 4 месяца</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review">
+            <div class="review__inner">
+              <div class="review__avatar" aria-hidden="true">ЕЛ</div>
+              <div>
+                <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+                <p class="review__text">«Ходила на стретчинг после сидячей работы — спина перестала болеть уже через месяц. Очень нравится, что можно рассчитать абонемент под свой график и выбрать нужное количество занятий.»</p>
+                <div class="review__author"><b>Елена Лебедева</b><span>Стретчинг · клиент клуба 1 год</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review">
+            <div class="review__inner">
+              <div class="review__avatar" aria-hidden="true">МП</div>
+              <div>
+                <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+                <p class="review__text">«Пилатес в мини-группе — именно то, что нужно для проработки мышц после травмы. Персональный тренер подобрал программу, всё аккуратно и безопасно. Рекомендую новичкам.»</p>
+                <div class="review__author"><b>Мария Петрова</b><span>Пилатес · клиент клуба 8 месяцев</span></div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="reviews__controls">
+        <button class="reviews__btn reviews__btn--prev" aria-label="Предыдущий отзыв">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="reviews__dots"></div>
+        <button class="reviews__btn reviews__btn--next" aria-label="Следующий отзыв">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Призыв к записи -->
+  <section class="cta">
+    <div class="container">
+      <h2 class="reveal">Ваше первое занятие — бесплатно</h2>
+      <p class="reveal" data-delay="1">Запишитесь на пробное занятие в удобном формате: групповое, мини-группа или персональное с тренером.</p>
+      <a class="btn btn--primary reveal" data-delay="2" href="record.html">Записаться на пробное занятие</a>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo" style="margin-bottom:20px">
+            <span class="logo__mark"><span>Г</span></span>
+            <span class="logo__text">
+              <span class="logo__title">Грация</span>
+              <span class="logo__sub">Fitness Club</span>
+            </span>
+          </a>
+          <p>Движение, которое вдохновляет. Мы помогаем сделать тело сильнее, а жизнь — активнее и радостнее.</p>
+          <div class="socials">
+            <a href="#" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 17c-5 0-8-3.5-8.2-9.3h2.6c.1 4.2 2 6 3.5 6.4V7.7h2.4v3.8c1.4-.2 2.9-1.8 3.4-3.8H19c-.4 2.5-2 4.1-3.1 4.8 1.1.6 2.9 2 3.6 4.5h-2.7c-.5-1.6-1.9-2.9-3.6-3.1V17H13z"/></svg></a>
+            <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.3L2.9 11.5c-.8.3-.8 1.4.1 1.6l4.6 1.4 1.8 5.5c.2.7 1.1.9 1.6.3l2.5-2.7 4.6 3.4c.6.4 1.5.1 1.7-.7l3-14.9c.2-.8-.6-1.4-1.3-1.1zM8.6 13.9l9.4-5.9-7.6 6.9-.3 3-1.5-4z"/></svg></a>
+            <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.5 15.3L2 22l4.9-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 01-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.5.7.6-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Разделы</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="services.html">Услуги</a></li>
+            <li><a href="index.html#advantages">Преимущества</a></li>
+            <li><a href="record.html">Запись на занятие</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Контакты</h4>
+          <ul class="footer__contacts">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>г. Москва, ул. Спортивная, д. 15</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+              <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <a href="mailto:info@grace-fitness.ru">info@grace-fitness.ru</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Фитнес-клуб «Грация». Все права защищены.</span>
+        <span>Политика конфиденциальности · Условия использования</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

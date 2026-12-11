@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Запись на пробное занятие в фитнес-клубе «Грация». Заполните форму и выберите направление.">
+  <title>Запись на пробное занятие — Фитнес-клуб «Грация»</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header header--light">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Грация — на главную">
+        <span class="logo__mark"><span>Г</span></span>
+        <span class="logo__text">
+          <span class="logo__title">Грация</span>
+          <span class="logo__sub">Fitness Club</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="services.html">Услуги</a></li>
+          <li><a class="nav__link" href="index.html#advantages">Преимущества</a></li>
+          <li><a class="nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary" href="record.html">Записаться</a>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" aria-label="Мобильное меню">
+    <a href="index.html">Главная</a>
+    <a href="services.html">Услуги</a>
+    <a href="index.html#advantages">Преимущества</a>
+    <a href="#contacts">Контакты</a>
+    <a class="btn btn--primary" href="record.html">Записаться на пробное занятие</a>
+  </nav>
+
+  <main class="record">
+    <!-- Левая колонка с фото -->
+    <aside class="record__aside">
+      <img src="img/yoga-hero.jpg" alt="Занятие в фитнес-клубе «Грация»">
+      <div>
+        <span class="eyebrow" style="color:#ffc46b">Пробное занятие</span>
+        <h2>Первый шаг к себе — бесплатно</h2>
+        <p style="margin-bottom:24px">Заполните форму, и администратор клуба свяжется с вами, чтобы подтвердить удобное время.</p>
+        <ul class="record__perks">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            <span>Бесплатно и без обязательств</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            <span>Можно выбрать любое направление</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            <span>Поможем подобрать тариф и тренера</span>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Колонка формы -->
+    <section class="record__main">
+      <div class="record__form-wrap">
+        <div class="breadcrumbs breadcrumbs--dark"><a href="index.html">Главная</a> / Запись</div>
+        <h1>Записаться на пробное занятие</h1>
+        <p>Все поля обязательны для заполнения.</p>
+
+        <form class="record__form" id="recordForm" novalidate>
+          <div class="form-group">
+            <label for="fullname">ФИО <span class="req">*</span></label>
+            <input class="form-input" type="text" id="fullname" name="fullname"
+                   placeholder="Иванова Мария Петровна" autocomplete="name" required>
+            <div class="form-error" id="err-fullname"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Телефон <span class="req">*</span></label>
+            <input class="form-input" type="tel" id="phone" name="phone"
+                   placeholder="+7(XXX)-XXX-XX-XX" autocomplete="tel" required>
+            <div class="form-error" id="err-phone"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email <span class="req">*</span></label>
+            <input class="form-input" type="email" id="email" name="email"
+                   placeholder="example@mail.ru" autocomplete="email" required>
+            <div class="form-error" id="err-email"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Услуга <span class="req">*</span></label>
+            <select class="form-select" id="service" name="service" required>
+              <option value="" disabled selected>Выберите направление</option>
+              <option value="yoga">Йога</option>
+              <option value="stretching">Стретчинг</option>
+              <option value="jumping">Джампинг</option>
+              <option value="pilates">Пилатес</option>
+            </select>
+            <div class="form-error" id="err-service"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox">
+              <input type="checkbox" id="consent" name="consent" required>
+              <span>Я согласен с <a href="#" onclick="return false">политикой клуба</a> и обработкой персональных данных <span class="req">*</span></span>
+            </label>
+            <div class="form-error" id="err-consent"></div>
+          </div>
+
+          <button class="btn btn--primary" type="submit" id="submitBtn">Записаться</button>
+          <p class="form-error" id="form-global" style="text-align:center;margin-top:14px"></p>
+        </form>
+
+        <div class="form-success" id="success">
+          <div class="form-success__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <h3>Вы записаны!</h3>
+          <p id="successText">Спасибо! Администратор свяжется с вами в ближайшее время.</p>
+          <a class="btn btn--violet" href="index.html" style="margin-top:10px">Вернуться на главную</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo" style="margin-bottom:20px">
+            <span class="logo__mark"><span>Г</span></span>
+            <span class="logo__text">
+              <span class="logo__title">Грация</span>
+              <span class="logo__sub">Fitness Club</span>
+            </span>
+          </a>
+          <p>Движение, которое вдохновляет. Мы помогаем сделать тело сильнее, а жизнь — активнее и радостнее.</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="services.html">Услуги</a></li>
+            <li><a href="index.html#advantages">Преимущества</a></li>
+            <li><a href="record.html">Запись на занятие</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul class="footer__contacts">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>г. Москва, ул. Спортивная, д. 15</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
+              <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <a href="mailto:info@grace-fitness.ru">info@grace-fitness.ru</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Фитнес-клуб «Грация». Все права защищены.</span>
+        <span>Политика конфиденциальности · Условия использования</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/record.js"></script>
+</body>
+</html>
